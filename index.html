@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form Submission</h1>
+    <form action="backend.php" method="post">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username"/><br><br>
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email"/><br><br>
+        <input type="submit" value="Submit via POST"/>
+    
+    </form>
+    <br>
+    <form action="backend.php" method="get">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username"/><br><br>
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email"/><br><br>
+        <input type="submit" value="Submit via GET"/>
+    </form>
+</body>
+</html>
